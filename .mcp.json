@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "kituno": {
+      "url": "https://kituno.com/api/mcp"
+    }
+  }
+}
